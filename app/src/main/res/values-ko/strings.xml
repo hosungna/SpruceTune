@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpruceTune</string>
+    <string name="lang_toggle">EN</string>
+
+    <string name="label_now_tuning">조율 중</string>
+    <string name="label_auto_detect">자동 감지</string>
+    <string name="label_locked">줄 고정</string>
+    <string name="hz_format">%1$s Hz</string>
+    <string name="cents_format">%1$s¢</string>
+    <string name="gauge_flat">플랫</string>
+    <string name="gauge_sharp">샤프</string>
+
+    <string name="cue_tighten">감기 ↑</string>
+    <string name="cue_loosen">풀기 ↓</string>
+    <string name="cue_in_tune">정확함 ✓</string>
+    <string name="cue_pluck">줄을 튕겨 주세요</string>
+
+    <string name="start_mic">마이크 시작</string>
+    <string name="stop_mic">마이크 중지</string>
+    <string name="status_listening">듣는 중…</string>
+    <string name="status_stopped">마이크 꺼짐</string>
+    <string name="tuned_count">%1$d/6 조율됨</string>
+
+    <string name="guitar_hint">줄이나 페그를 탭해 선택</string>
+    <string name="action_next">다음 줄</string>
+    <string name="action_play_ref">♪ 기준음</string>
+    <string name="action_reset">초기화</string>
+
+    <string name="settings_title">프리셋 · 설정</string>
+    <string name="preset_standard">스탠다드</string>
+    <string name="preset_drop_d">드롭 D</string>
+    <string name="preset_open_g">오픈 G</string>
+    <string name="preset_open_d">오픈 D</string>
+    <string name="preset_eb">반음 내림 (E♭)</string>
+    <string name="preset_chromatic">크로매틱</string>
+    <string name="detect_mode_label">줄 선택 방식</string>
+    <string name="mode_auto">자동 감지</string>
+    <string name="mode_locked">줄 고정</string>
+    <string name="calibration_label">A4 기준음</string>
+    <string name="calibration_value">%1$d Hz</string>
+    <string name="capo_label">카포</string>
+    <string name="capo_off">끄기</string>
+    <string name="capo_fret">%1$d 프렛</string>
+    <string name="auto_advance_label">조율 완료 후 다음 줄로 자동 이동</string>
+    <string name="auto_advance_hint">다음 안 조율된 줄로 넘어갑니다</string>
+
+    <string name="privacy_note">오디오는 기기에서만 처리됩니다. 녹음·업로드 없음.</string>
+    <string name="ref_playing">기준음 재생 중…</string>
+    <string name="lock_done">조율 완료!</string>
+
+    <string name="perm_rationale_title">마이크 권한이 필요합니다</string>
+    <string name="perm_rationale_body">기타 소리를 듣고 음정을 측정하려면 마이크 권한이 필요합니다. 오디오는 기기에서 실시간 분석만 하며 녹음·업로드하지 않습니다.</string>
+    <string name="perm_allow">허용</string>
+    <string name="perm_settings">설정 열기</string>
+    <string name="perm_cancel">나중에</string>
+    <string name="perm_denied_title">마이크가 차단됨</string>
+    <string name="perm_denied_body">설정에서 마이크 권한을 켜야 조율을 시작할 수 있습니다. 설정 → 권한 → 마이크에서 켜 주세요.</string>
+    <string name="perm_error">마이크를 시작할 수 없습니다. 다른 오디오 앱을 닫고 다시 시도해 주세요.</string>
+</resources>
