@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SpruceTune</string>
+    <string name="lang_toggle">한국어</string>
+
+    <string name="label_now_tuning">Now tuning</string>
+    <string name="label_auto_detect">Auto detect</string>
+    <string name="label_locked">Locked</string>
+    <string name="hz_format">%1$s Hz</string>
+    <string name="cents_format">%1$s¢</string>
+    <string name="gauge_flat">FLAT</string>
+    <string name="gauge_sharp">SHARP</string>
+
+    <string name="cue_tighten">Tighten ↑</string>
+    <string name="cue_loosen">Loosen ↓</string>
+    <string name="cue_in_tune">In tune ✓</string>
+    <string name="cue_pluck">Pluck a string</string>
+
+    <string name="start_mic">Start microphone</string>
+    <string name="stop_mic">Stop microphone</string>
+    <string name="status_listening">Listening…</string>
+    <string name="status_stopped">Microphone off</string>
+    <string name="tuned_count">%1$d/6 tuned</string>
+
+    <string name="guitar_hint">Tap a string or peg to select</string>
+    <string name="action_next">Next string</string>
+    <string name="action_play_ref">♪ Play ref</string>
+    <string name="action_reset">Reset</string>
+
+    <string name="settings_title">Presets &amp; settings</string>
+    <string name="preset_standard">Standard</string>
+    <string name="preset_drop_d">Drop D</string>
+    <string name="preset_open_g">Open G</string>
+    <string name="preset_open_d">Open D</string>
+    <string name="preset_eb">Half-step down (E♭)</string>
+    <string name="preset_chromatic">Chromatic</string>
+    <string name="detect_mode_label">String selection</string>
+    <string name="mode_auto">Auto detect</string>
+    <string name="mode_locked">Locked string</string>
+    <string name="calibration_label">A4 calibration</string>
+    <string name="calibration_value">%1$d Hz</string>
+    <string name="capo_label">Capo</string>
+    <string name="capo_off">Off</string>
+    <string name="capo_fret">Fret %1$d</string>
+    <string name="auto_advance_label">Auto-advance after lock-in</string>
+    <string name="auto_advance_hint">Steps to the next untuned string</string>
+
+    <string name="privacy_note">Audio is processed on your device. No recording or upload.</string>
+    <string name="ref_playing">Playing reference…</string>
+    <string name="lock_done">In tune!</string>
+
+    <string name="perm_rationale_title">Microphone access needed</string>
+    <string name="perm_rationale_body">SpruceTune listens to your guitar to measure the pitch. Audio is analyzed live on your device — nothing is recorded or uploaded.</string>
+    <string name="perm_allow">Allow</string>
+    <string name="perm_settings">Open Settings</string>
+    <string name="perm_cancel">Not now</string>
+    <string name="perm_denied_title">Microphone is blocked</string>
+    <string name="perm_denied_body">Microphone permission is turned off for SpruceTune. Enable it in Settings → Permissions → Microphone to start tuning.</string>
+    <string name="perm_error">Could not start the microphone. Close other audio apps and try again.</string>
+</resources>
